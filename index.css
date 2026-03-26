@@ -1,0 +1,18 @@
+body {
+    font: 1em sans-serif;
+    width: 200px;
+    padding: 0;
+    margin: 0 auto;
+}
+
+
+#book-form {
+        display: inline-block;
+        /* Form outline */
+        padding: 1em;
+        border: 1px solid #cccccc;
+        border-radius: 1em;
+}
+
+
+
