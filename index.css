@@ -1,10 +1,14 @@
 body {
     font: 1em sans-serif;
-    width: 200px;
+    /*width: 200px;*/
     padding: 0;
     margin: 0 auto;
 }
 
+.all-container {
+    display: grid;
+    justify-items: center;
+}
 
 #book-form {
         display: inline-block;
@@ -18,7 +22,23 @@ body {
     border: 1px solid #cccccc;
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
     border-radius: 10px;
+    width: 200px;
+    background-color: skyblue;
 
 }
 
+
+.form-container {
+    width: 200px;
+}
+
+.grid-container {
+    display: flex;
+    overflow: auto;
+    /*width: 100%;*/
+    /*grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));*/
+    flex-wrap: wrap;
+    background-color: lightgray;
+    gap: 8px;
+}
 
