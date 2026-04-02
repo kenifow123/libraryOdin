@@ -1,4 +1,5 @@
 const myLibrary = [];
+const form = document.querySelector('form');
 
 function Book(name, author) {
     this.id = crypto.randomUUID();
@@ -7,7 +8,7 @@ function Book(name, author) {
 }
 
 function addBookToLibrary() {
-
+    let newBook = new Book();
 }
 
 function displayAllBooks(library) {
@@ -15,3 +16,10 @@ function displayAllBooks(library) {
 
     }
 }
+
+//form submitted
+form.addEventListener('submit', (event) => {
+    event.preventDefault();
+
+    const bookName = document.querySelector('book-name');
+});
